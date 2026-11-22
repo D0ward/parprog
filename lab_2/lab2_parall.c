@@ -2,55 +2,63 @@
 #include <stdlib.h>
 #include <time.h>
 #include <omp.h>
+#include <limits.h>
 
-int main(int argc, char** argv) {
+#ifndef REPEATS
+#define REPEATS 1000
+#endif
+
+int main() {
     
     const int size = 10000000;     ///< Number of array elements
-    const int times = 100;
+   
     const int random_seed = 920214; ///< RNG seed
     const int target = 16;          ///< Number to look for
 
     int* array = 0;                 ///< The array we need to find the max in
-    int  index = -1;                ///< The index of the element we need
 
-    /* Initialize the RNG */
     srand(random_seed);
-    printf("| Threads | avg_time |\n");
-    for(int threads = 1; threads <= 16; threads++)
-    {
-        double time_summ = 0.0;
 
-        /* Generate the random array */
-        array = (int*)malloc(size*sizeof(int));
-        for (int t = 0; t < times; t++){
+    array = malloc((size_t)size * sizeof(*array));
+    for (int i = 0; i < size; ++i) array[i] = rand();
+    
 
-            for(int i=0; i<size; i++) { array[i] = rand(); }
-
-            clock_t begin = clock();
-
-            #pragma omp parallel num_threads(threads) shared(array, size, target) reduction(min: index) default(none)
+    for (int i = 0; i < size; ++i) if (array[i] == target) array[i] = 17;
+    array[size - 1] = target;
+    
+    omp_set_dynamic(0);
+    
+    printf("threads,search_us,empty_parallel_us,index\n");
+    for (int threads = 1; threads <= 16; ++threads) {
+        double search_total = 0, overhead_total = 0;
+        int answer = -1;
+        for (int r = 0; r < REPEATS; ++r) {
+            int index = INT_MAX;
+            double start = omp_get_wtime();
+            
+            #pragma omp parallel num_threads(threads) reduction(min:index)
             {
-                #pragma omp for
-                for(int i = 0; i < size; i++) {
-                    if(index == size && array[i] == target) {
-                        index = i;
-                    }
-                }
+                #pragma omp for schedule(static)
+                for (int i = 0; i < size; ++i)
+                    if (array[i] == target && i < index) index = i;
             }
-
-            clock_t end = clock();
-            double exec_time = ((double)(end - begin)) / CLOCKS_PER_SEC;
             
-            time_summ += exec_time;
+            search_total += omp_get_wtime() - start;
+            answer = index == INT_MAX ? -1 : index;
             
+            volatile int sink = 0;
+            start = omp_get_wtime();
+            #pragma omp parallel num_threads(threads) reduction(+:sink)
+            { 
+                sink += omp_get_thread_num() == -1; 
+            }
+            overhead_total += omp_get_wtime() - start;
         }
 
-        double avg_time = (time_summ / times) * 1e6;
-        printf("| %8d | %8.3lf |\n", threads, avg_time);
-        free(array);
-
+        printf("%d,%.3f,%.3f,%d\n", threads, search_total * 1e6 / REPEATS, overhead_total * 1e6 / REPEATS, answer);
     }
-    
-    
+
+    free(array);
+
     return 0;
 }

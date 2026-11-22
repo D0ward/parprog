@@ -1,12 +1,14 @@
-compile:
-	gcc lab2.c -o build/lab2
-	gcc lab2_time_avg.c -o build/lab2_time_avg
-	gcc lab2_time_min.c -o build/lab2_time_min
-	gcc lab2_time_max.c -o build/lab2_time_max
-	gcc lab2_parall.c -fopenmp -o build/lab2_parall
-run:
-	./build/lab2
-	./build/lab2_time_avg
-	./build/lab2_time_min
-	./build/lab2_time_max
-	./build/lab2_parall
+CC = gcc
+CFLAGS = -O2 -Wall -Wextra -std=c11
+OMPFLAGS = -fopenmp
+.PHONY: all run clean
+all: build/lab2_parall
+build:
+	mkdir -p build
+build/lab2_parall: lab2_parall.c | build
+	$(CC) $(CFLAGS) $(OMPFLAGS) $< -o $@
+run: all
+	./build/lab2_parall > results.csv
+	python3 graph_parall.py
+clean:
+	rm -rf build results.csv figure
