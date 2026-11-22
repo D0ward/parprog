@@ -24,8 +24,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 
-ARRAY_SIZE = 10_000_000
-REPEATS = 100
+ARRAY_SIZE = 10000000
+REPEATS = 1000
 PROCESS_COUNTS = tuple(range(1, 17))
 CSV_FIELDS = ("processes", "count", "repeats", "time_us")
 

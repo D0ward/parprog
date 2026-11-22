@@ -16,20 +16,21 @@
 #include <string_view>
 #include <vector>
 
-namespace {
-constexpr int default_count = 10'000'000;
-constexpr int default_repeats = 100;
-constexpr unsigned random_seed = 920215;
-
-bool parse_positive(const char* argument, int& value)
+namespace
 {
-    const char* end = argument + std::strlen(argument);
-    const auto result = std::from_chars(argument, end, value);
-    return result.ec == std::errc{} && result.ptr == end && value > 0;
-}
-}  // namespace
+    constexpr int default_count = 10'000'000;
+    constexpr int default_repeats = 100;
+    constexpr unsigned random_seed = 920215;
 
-int main(int argc, char** argv)
+    bool parse_positive(const char *argument, int &value)
+    {
+        const char *end = argument + std::strlen(argument);
+        const auto result = std::from_chars(argument, end, value);
+        return result.ec == std::errc{} && result.ptr == end && value > 0;
+    }
+} // namespace
+
+int main(int argc, char **argv)
 {
     MPI_Init(&argc, &argv);
 
@@ -41,9 +42,10 @@ int main(int argc, char** argv)
     const bool check = argc == 2 && std::string_view(argv[1]) == "--check";
     int count = check ? 10 : default_count;
     int repeats = check ? 1 : default_repeats;
-    if (!check && (argc > 3 || (argc >= 2 && !parse_positive(argv[1], count))
-                   || (argc == 3 && !parse_positive(argv[2], repeats)))) {
-        if (rank == 0) {
+    if (!check && (argc > 3 || (argc >= 2 && !parse_positive(argv[1], count)) || (argc == 3 && !parse_positive(argv[2], repeats))))
+    {
+        if (rank == 0)
+        {
             std::cerr << "Usage: lab5 [--check | [array_size [repeats]]]\n";
         }
         MPI_Finalize();
@@ -51,9 +53,12 @@ int main(int argc, char** argv)
     }
 
     std::vector<int> array;
-    try {
+    try
+    {
         array.resize(count);
-    } catch (const std::bad_alloc&) {
+    }
+    catch (const std::bad_alloc &)
+    {
         std::cerr << "Rank " << rank << ": cannot allocate the array\n";
         MPI_Abort(MPI_COMM_WORLD, EXIT_FAILURE);
         return EXIT_FAILURE;
@@ -67,14 +72,18 @@ int main(int argc, char** argv)
     int global_max = lowest;
     int valid = 1;
 
-    if (rank == 0) {
+    if (rank == 0)
+    {
         std::srand(random_seed);
     }
 
-    for (int repeat = 0; repeat < repeats; ++repeat) {
+    for (int repeat = 0; repeat < repeats; ++repeat)
+    {
         int expected = lowest;
-        if (rank == 0) {
-            for (int& element : array) {
+        if (rank == 0)
+        {
+            for (int &element : array)
+            {
                 element = std::rand();
                 expected = std::max(expected, element);
             }
@@ -88,31 +97,39 @@ int main(int argc, char** argv)
 
         // При processes > count некоторые процессы получают пустой диапазон.
         int local_max = lowest;
-        for (int i = begin; i < end; ++i) {
+        for (int i = begin; i < end; ++i)
+        {
             local_max = std::max(local_max, array[i]);
         }
 
         MPI_Reduce(&local_max, &global_max, 1, MPI_INT, MPI_MAX, 0, MPI_COMM_WORLD);
 
-        if (rank == 0) {
+        if (rank == 0)
+        {
             total_seconds += MPI_Wtime() - start_time;
-            if (global_max != expected) {
+            if (global_max != expected)
+            {
                 std::cerr << "Iteration " << repeat + 1 << ": expected "
                           << expected << ", got " << global_max << '\n';
                 valid = 0;
             }
         }
         MPI_Bcast(&valid, 1, MPI_INT, 0, MPI_COMM_WORLD);
-        if (!valid) {
+        if (!valid)
+        {
             break;
         }
     }
 
-    if (rank == 0 && valid) {
-        if (check) {
+    if (rank == 0 && valid)
+    {
+        if (check)
+        {
             std::cout << "OK. Processes: " << processes << ", array size: " << count
                       << ", maximum: " << global_max << '\n';
-        } else {
+        }
+        else
+        {
             std::cout.imbue(std::locale::classic());
             std::cout << "processes,count,repeats,time_us\n"
                       << processes << ',' << count << ',' << repeats << ','
