@@ -1,0 +1,771 @@
+mpic++ -O2 -std=c++17 -fopenmp lab7_balance.cpp -o /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 45.074027 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.997741 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.487476 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.981078 s, 1435207 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.124150 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 16.000614 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 15.625341 s, 1500283 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.065080 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.460991 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.295861 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.236432 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.047866 s, 710784 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.030527 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 10.667230 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 9.340989 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 8.626266 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 10.949340 s, 750844 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.449118 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.885473 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.161507 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.565434 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.748795 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.308049 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.897165 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.926892 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.430651 s, 354007 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.147518 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.709491 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 7.881929 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 7.955614 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 6.935439 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.950260 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 8.083036 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 8.050384 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.786179 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.423015 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.084208 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 8.355198 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 7.135481 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.345112 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.433683 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 7.667612 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 8.054166 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.782070 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.298118 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.337809 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.401704 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.052413 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.696725 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.291208 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.602732 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.278022 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.112921 s, 354007 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.794993 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 9.737272 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 9.511048 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 10.719331 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 10.338115 s, 750844 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.198743 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 7.184074 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.512131 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.307661 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.189266 s, 710784 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.404661 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 15.300657 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 14.614773 s, 1500283 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 17.930436 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 13.309090 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 17.911314 s, 1435207 primes
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.978886 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.837865 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.517162 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 12.248087 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.502173 s, 1435207 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 17.460655 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 17.351393 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 16.799007 s, 1500283 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.814413 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.044626 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.252944 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 8.994963 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.796218 s, 710784 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.288291 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 9.754658 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 10.205996 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.896152 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 10.015845 s, 750844 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.507037 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.339841 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.760069 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.495914 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.028180 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.241032 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.571568 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.271232 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.482634 s, 354007 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.364155 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 8.293638 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 8.204248 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 6.849721 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.685693 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 8.010363 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 8.047522 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 7.798164 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.749689 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.112817 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.270729 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 7.887537 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 7.251531 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.779836 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.903229 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 8.024843 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 7.785696 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.508358 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.171673 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.024022 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.243214 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.175778 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.003591 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.951298 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.630755 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.997249 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.150529 s, 354007 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 9.652896 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 9.247404 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 8.734735 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.488275 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 9.570333 s, 750844 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.239851 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.532726 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 7.816910 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.229509 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.126296 s, 710784 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.654742 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 14.112928 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 15.548547 s, 1500283 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.593860 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 12.168533 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.582170 s, 1435207 primes
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.878981 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.868144 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.970129 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.645013 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.954206 s, 1435207 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.711885 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 15.603912 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 15.459039 s, 1500283 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 12.282939 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.640513 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.301228 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.465261 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 12.267457 s, 710784 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 9.662645 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 9.197524 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 9.579734 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.261287 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 9.151743 s, 750844 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.478722 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.189233 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.952819 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.548077 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.835752 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.073245 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.744754 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.386589 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.456133 s, 354007 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.958469 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.394433 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 7.943794 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 8.702647 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.913193 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 8.857798 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 8.016978 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 7.479440 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.010862 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.249181 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 8.024724 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 7.757591 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 7.906761 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 8.167154 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.989299 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 7.670172 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 7.400330 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.056596 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.194549 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.259950 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.884428 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.823699 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.324515 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.618420 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.754760 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.561427 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.174311 s, 354007 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.519057 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 11.435315 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 8.982239 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.100165 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 11.411390 s, 750844 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.656150 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.599517 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.839908 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.323245 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.647054 s, 710784 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 14.823420 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 14.717768 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 14.077368 s, 1500283 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 20.242361 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.328080 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 20.233733 s, 1435207 primes
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.873380 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.990818 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.233501 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.818306 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.219093 s, 1435207 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 14.547816 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 14.183336 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 14.437979 s, 1500283 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.762946 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.099228 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.570891 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.553477 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.745743 s, 710784 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 13.020397 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 12.541689 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 12.932540 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 8.869682 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 9.659836 s, 750844 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.426066 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.154311 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.655657 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.034914 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.069822 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.244924 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.631814 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.404697 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.204332 s, 354007 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.460904 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.549992 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 7.905789 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 7.825597 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.635700 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.724579 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 8.396649 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 8.175284 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.040742 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.718569 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 8.276347 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 8.629849 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 7.594175 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.766033 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.325616 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 8.257122 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 8.388533 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.731034 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.320502 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.792479 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.308096 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.355959 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.644392 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.222694 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.612843 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.296195 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.239242 s, 354007 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.406010 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 10.057706 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 9.664249 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.938539 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 10.327575 s, 750844 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.980309 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.039117 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 9.021271 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.218974 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.971107 s, 710784 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.904462 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 15.798337 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 15.793866 s, 1500283 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 17.593519 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 10.517505 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 17.584875 s, 1435207 primes
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.823225 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.932205 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.379911 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 10.506973 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.371245 s, 1435207 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.345327 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 15.001643 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 16.236227 s, 1500283 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.255571 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 7.346610 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.052959 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.520424 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.242826 s, 710784 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 12.717255 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 12.374766 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 8.269702 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.940477 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 12.635754 s, 750844 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.504285 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.460363 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.560292 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.360057 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.727362 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.194115 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.493035 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.483970 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.057278 s, 354007 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.382011 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.348820 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 7.472739 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 8.236344 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 8.316514 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 7.746098 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 7.734551 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 7.385317 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 7.598092 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.532099 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49975297], 2 threads, 7.804411 s, 375262 primes
+Rank 1: [4098, 49979393], 2 threads, 8.084650 s, 374562 primes
+Rank 2: [8194, 49983489], 2 threads, 8.317725 s, 375003 primes
+Rank 3: [12290, 49987585], 2 threads, 7.247642 s, 375688 primes
+Rank 4: [16386, 49991681], 2 threads, 8.339344 s, 375161 primes
+Rank 5: [20482, 49995777], 2 threads, 7.583983 s, 374877 primes
+Rank 6: [24578, 49999873], 2 threads, 7.364504 s, 375425 primes
+Rank 7: [28674, 50000000], 2 threads, 8.443770 s, 375156 primes
+mpirun -np 8 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.430075 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.331277 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 4.922140 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.319046 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.253915 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.203350 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.628287 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.096527 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.412429 s, 354007 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 9.771101 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49991681], 2 threads, 8.676373 s, 750423 primes
+Rank 1: [4098, 49995777], 2 threads, 9.696153 s, 749439 primes
+Rank 2: [8194, 49999873], 2 threads, 9.472347 s, 750428 primes
+Rank 3: [12290, 50000000], 2 threads, 9.650282 s, 750844 primes
+mpirun -np 4 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.373056 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.645504 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.260707 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.957225 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.363160 s, 710784 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance cyclic 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic 4096
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 17.895556 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/cyclic_primes.txt
+Rank 0: [2, 49999873], 2 threads, 17.793005 s, 1500851 primes
+Rank 1: [4098, 50000000], 2 threads, 17.564081 s, 1500283 primes
+mpirun -np 2 /home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance mpi 2 50000000 2 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.278976 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/mpi_primes.txt
+Rank 0: [2, 25000001], 2 threads, 10.865757 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.270557 s, 1435207 primes
+/home/doward/parprog/lab_7/balance_pb0qcc13/lab7_balance seq 2 50000000 /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 45.929184 s
+Primes: /home/doward/parprog/lab_7/balance_pb0qcc13/scratch_ui9ca7cb/seq_primes.txt

@@ -1,0 +1,160 @@
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.949602 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.665850 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.487047 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.877815 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.046775 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.649214 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.692144 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.606959 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 9.469382 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.506371 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.670850 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.873728 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.889893 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.609611 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 7.571298 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.007928 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.858639 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.592291 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.653916 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.635253 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 7.835021 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.698153 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.633217 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.770116 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 45.232017 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.149164 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.992688 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.421330 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.001003 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.131361 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.927020 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.931250 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.759865 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.508191 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.910672 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.936486 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.922806 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.374897 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.237994 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 9.279122 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.253388 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.358955 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 12.247882 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.207439 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.835254 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.904194 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 12.230436 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.808789 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.765871 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.801840 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.609650 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 7.923369 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.794608 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.783665 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 12.539342 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.033016 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.474663 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.904838 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 12.521767 s, 710784 primes
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.770213 s
+Primes: /home/doward/parprog/lab_7/benchmark.nMmvcQ/current/sequential_primes.txt

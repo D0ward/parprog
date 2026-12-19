@@ -1,0 +1,2 @@
+start,end,mpi_processes,total_threads,sequential_s,parallel_s,speedup,efficiency_percent,prime_count
+2,50000000,2,4,44.84993736400029,16.58190601780002,2.7047516320413143,67.61879080103286,3001134

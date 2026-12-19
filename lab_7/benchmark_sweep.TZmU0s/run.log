@@ -1,0 +1,500 @@
+=== Run 1: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 45.030204 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 1: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.946676 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.932485 s, 3001134 primes
+=== Run 1: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.671461 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 10.919183 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.654880 s, 1435207 primes
+=== Run 1: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.970977 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.385747 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.359147 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.695347 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.953293 s, 710784 primes
+=== Run 1: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.673796 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.962572 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 4.815316 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.038808 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.874194 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.645690 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.899738 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.051831 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.651927 s, 354007 primes
+=== Run 2: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.609156 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.443893 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 4.672100 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.329326 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.762691 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.689452 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 8.163944 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.001336 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.587503 s, 354007 primes
+=== Run 2: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.453880 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.755603 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.810992 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.644109 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.437593 s, 710784 primes
+=== Run 2: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.020127 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.084128 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.007062 s, 1435207 primes
+=== Run 2: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.280935 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.269161 s, 3001134 primes
+=== Run 2: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.824430 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 3: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.770351 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 3: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.129615 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.115771 s, 3001134 primes
+=== Run 3: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.816344 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 12.088297 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.799620 s, 1435207 primes
+=== Run 3: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.670461 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.744794 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 6.935152 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.283192 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.652359 s, 710784 primes
+=== Run 3: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.698372 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.486174 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.777928 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 5.893968 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.342589 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.216346 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.822824 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.684049 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.675110 s, 354007 primes
+=== Run 4: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.565857 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.366886 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.782508 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.333362 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.901695 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.245106 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.698642 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.106563 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.540741 s, 354007 primes
+=== Run 4: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.542671 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.323696 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.000609 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.105216 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.532148 s, 710784 primes
+=== Run 4: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.084297 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.264894 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.066657 s, 1435207 primes
+=== Run 4: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.209787 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.195435 s, 3001134 primes
+=== Run 4: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.790781 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 5: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.834762 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 5: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.200034 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.186903 s, 3001134 primes
+=== Run 5: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.711008 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 10.466214 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.694480 s, 1435207 primes
+=== Run 5: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.932905 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.918639 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 7.261082 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 9.254244 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.911600 s, 710784 primes
+=== Run 5: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.144331 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 3.604598 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.893438 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.773693 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.584925 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.455716 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.855585 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.733771 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.121347 s, 354007 primes
+=== Run 6: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.554405 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.530974 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.107201 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.362901 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.898468 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.226821 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.851596 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.891480 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.530646 s, 354007 primes
+=== Run 6: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.230852 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.568603 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.229625 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.019108 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.213763 s, 710784 primes
+=== Run 6: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.159665 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 14.729074 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.145419 s, 1435207 primes
+=== Run 6: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.738476 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.728956 s, 3001134 primes
+=== Run 6: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.924899 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 7: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.805304 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 7: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.187812 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.177884 s, 3001134 primes
+=== Run 7: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 16.955177 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 11.652783 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 16.941310 s, 1435207 primes
+=== Run 7: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 12.299748 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.658545 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 7.595914 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 11.378023 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 12.278896 s, 710784 primes
+=== Run 7: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.316032 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.109731 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.424213 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.540131 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.864018 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.387454 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.666649 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.103916 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.291038 s, 354007 primes
+=== Run 8: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.514425 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.302630 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.563324 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 5.875246 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.319304 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.799871 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.606021 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 7.879133 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.489422 s, 354007 primes
+=== Run 8: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.018694 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 5.539442 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.554058 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.578657 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.001749 s, 710784 primes
+=== Run 8: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 15.750652 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 10.950468 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 15.738543 s, 1435207 primes
+=== Run 8: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.224883 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.217694 s, 3001134 primes
+=== Run 8: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.765535 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 9: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.800635 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
+=== Run 9: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.324225 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.317023 s, 3001134 primes
+=== Run 9: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 18.725987 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 13.779919 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 18.717527 s, 1435207 primes
+=== Run 9: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 10.281385 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 7.604468 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.679392 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 8.636228 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 10.268624 s, 710784 primes
+=== Run 9: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.462707 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.330652 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.722450 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.442373 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 6.574475 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.430653 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.829036 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.440390 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.206169 s, 354007 primes
+=== Run 10: MPI=8 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 8
+Total threads: 16
+Prime count: 3001134
+Elapsed: 8.388241 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 6250001], 2 threads, 4.343449 s, 428816 primes
+Rank 1: [6250002, 12500001], 2 threads, 5.659039 s, 389887 primes
+Rank 2: [12500002, 18750001], 2 threads, 6.143259 s, 377431 primes
+Rank 3: [18750002, 25000001], 2 threads, 7.235061 s, 369793 primes
+Rank 4: [25000002, 31250001], 2 threads, 7.206707 s, 364470 primes
+Rank 5: [31250002, 37500001], 2 threads, 7.661961 s, 359953 primes
+Rank 6: [37500002, 43750001], 2 threads, 8.208584 s, 356777 primes
+Rank 7: [43750002, 50000000], 2 threads, 8.365935 s, 354007 primes
+=== Run 10: MPI=4 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 4
+Total threads: 8
+Prime count: 3001134
+Elapsed: 11.212671 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 12500001], 2 threads, 6.130901 s, 818703 primes
+Rank 1: [12500002, 25000001], 2 threads, 8.550055 s, 747224 primes
+Rank 2: [25000002, 37500001], 2 threads, 10.175898 s, 724423 primes
+Rank 3: [37500002, 50000000], 2 threads, 11.202522 s, 710784 primes
+=== Run 10: MPI=2 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 2
+Total threads: 4
+Prime count: 3001134
+Elapsed: 17.924341 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 25000001], 2 threads, 13.646059 s, 1565927 primes
+Rank 1: [25000002, 50000000], 2 threads, 17.913482 s, 1435207 primes
+=== Run 10: MPI=1 OMP=2 ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 2
+Prime count: 3001134
+Elapsed: 28.235944 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/parallel_primes.txt
+Rank 0: [2, 50000000], 2 threads, 28.228661 s, 3001134 primes
+=== Run 10: sequential ===
+Range: [2, 50000000]
+MPI processes: 1
+Total threads: 1
+Prime count: 3001134
+Elapsed: 44.952473 s
+Primes: /home/doward/parprog/lab_7/benchmark_sweep.TZmU0s/current/sequential_primes.txt
